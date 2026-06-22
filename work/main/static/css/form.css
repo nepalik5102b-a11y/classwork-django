@@ -1,0 +1,209 @@
+/* ==========================================
+   1. GLOBAL & BODY ADJUSTMENTS
+   ========================================== */
+body {
+    background: linear-gradient(135deg, #1e90ff, #0066cc);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Overrides Bootstrap's dark search button text to contrast nicely */
+.navbar .btn-outline-dark {
+    color: #ffffff !important;
+    border-color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar .btn-outline-dark:hover {
+    background-color: #ffffff !important;
+    color: #212529 !important;
+}
+
+
+/* ==========================================
+   3. CONTACT FORM CARD STYLING
+   (Targets only forms that are NOT the search bar)
+   ========================================== */
+form:not([role="search"]) {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    margin: 60px auto;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+}
+
+/* Form Heading Title */
+form:not([role="search"]) h1 {
+    color: #0c5adb;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* Input Group Wrappers */
+form:not([role="search"]) div {
+    margin-bottom: 20px;
+}
+
+/* Form Labels */
+form:not([role="search"]) label {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: #222222;
+    margin-bottom: 12px;
+}
+
+/* Contact Form Input Fields (Text, Number, Email, Textarea) */
+form:not([role="search"]) input[type="text"],
+form:not([role="search"]) input[type="number"],
+form:not([role="search"]) input[type="email"],
+form:not([role="search"]) textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ccced1;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #333333;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Input Focus Glow */
+form:not([role="search"]) input:focus,
+form:not([role="search"]) textarea:focus {
+    border-color: #0c5adb;
+    box-shadow: 0 0 0 3px rgba(12, 90, 219, 0.15);
+}
+
+/* Placeholder adjustments */
+form:not([role="search"]) ::placeholder {
+    color: #888888;
+}
+
+/* Textarea Message field constraint */
+form:not([role="search"]) textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* Contact Form Submit & Action Buttons */
+form:not([role="search"]) button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #ffffff;
+    background: linear-gradient(to right, #0084ff, #0c5adb);
+    margin-top: 15px;
+    transition: opacity 0.2s;
+}
+
+form:not([role="search"]) button:hover {
+    opacity: 0.9;
+}
+
+
+
+
+
+
+/* Container styling for the form card */
+form {
+    background-color: white;
+    width: 100%;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Form Title */
+form h1 {
+    color: #0c5adb;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* Wrapper divs for inputs */
+form div {
+    margin-bottom: 20px;
+}
+
+/* Input Labels */
+form label {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 12px;
+}
+
+/* Text Inputs, Email, Number, and Textarea */
+form input[type="text"],
+form input[type="number"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #333;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+/* Highlight input field on click/focus */
+form input:focus,
+form textarea:focus {
+    border-color: #0c5adb;
+}
+
+/* Placeholder text color */
+form ::placeholder {
+    color: #777;
+}
+
+/* Specific sizing for the message box */
+form textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* Buttons styling */
+form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(to right, #0084ff, #0c5adb);
+    margin-top: 15px;
+    transition: opacity 0.2s;
+}
+
+/* Hover effect for buttons */
+form button:hover {
+    opacity: 0.9;
+}

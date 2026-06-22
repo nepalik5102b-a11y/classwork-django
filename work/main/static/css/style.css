@@ -1,0 +1,89 @@
+/* 1. Parent Container: This forces items side-by-side */
+.card-container {
+    display: grid;
+    /* Automatically fits as many columns as possible, minimum 280px wide each */
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px; /* Space between rows and columns */
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 2. Individual Card Styling */
+.card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column; /* Stacks image and body vertically */
+    height: 100%; /* Makes all cards in a row equal height */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 3. Image Handling (Prevents giant or squished images) */
+.card-img-wrapper {
+    width: 100%;
+    height: 250px; /* Forces a uniform height across all product images */
+    overflow: hidden;
+    background-color: #f8f9fa;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Crops the image perfectly without stretching it */
+}
+
+/* 4. Card Content Layout */
+.card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Pushes content down to keep button at the bottom */
+}
+
+.card-title {
+    margin: 0 0 10px 0;
+    font-size: 1.25rem;
+    color: #333;
+    text-transform: capitalize;
+}
+
+.describe {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Absorbs extra space so prices/buttons align perfectly */
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+/* 5. Button Styling */
+.btn-buy {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid #212529;
+    color: #212529;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-buy:hover {
+    background-color: #212529;
+    color: #fff;
+}

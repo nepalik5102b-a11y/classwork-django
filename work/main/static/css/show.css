@@ -1,0 +1,100 @@
+.container {
+    padding: 40px 20px;
+}
+
+.alert-info {
+    background: #ffffff;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    padding: 25px;
+    color: inherit;
+}
+
+.table {
+    margin-bottom: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+}
+
+.table thead tr {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+}
+
+.table thead th {
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.8rem;
+    padding: 16px 18px;
+    border: none;
+}
+
+.table thead th:first-child {
+    border-top-left-radius: 10px;
+}
+
+.table thead th:last-child {
+    border-top-right-radius: 10px;
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f8f9fc;
+}
+
+.table tbody tr:hover {
+    background-color: #eef0ff;
+    transform: scale(1.01);
+}
+
+.table tbody th,
+.table tbody td {
+    padding: 14px 18px;
+    vertical-align: middle;
+    border-top: 1px solid #eef0f5;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.table tbody th[scope="row"] {
+    color: #6366f1;
+    font-weight: 700;
+}
+
+.table tbody td {
+    word-break: break-word;
+}
+
+/* Optional: zebra-free clean look on small screens */
+@media (max-width: 768px) {
+    .table thead {
+        display: none;
+    }
+    .table tbody tr {
+        display: block;
+        margin-bottom: 12px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .table tbody td,
+    .table tbody th {
+        display: block;
+        text-align: right;
+        border: none;
+        padding: 10px 15px;
+        position: relative;
+    }
+    .table tbody td::before,
+    .table tbody th::before {
+        content: attr(data-label);
+        float: left;
+        font-weight: 600;
+        color: #6366f1;
+    }
+}
